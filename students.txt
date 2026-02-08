@@ -1,0 +1,10 @@
+01, Claudine, 23, 90
+02, Dative, 22, 89
+03, Beatrice,25, 78
+04, Patrick, 24, 89
+05, Divine, 23, 77
+06, Gisele, 20, 97
+07, Daniella, 21, 92
+08, Trecy, 24, 80
+09, Celine, 21, 88
+10, Pamela, 36, 60
